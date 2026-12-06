@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\migrations\\20261206091356_x.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\migrations\\20261206091356_x.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|c:\\users\\ac-user12\\source\\repos\\codefirst\\codefirst\\models\\codefirstcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|Codefirst\\Codefirst.csproj|solutionrelative:codefirst\\models\\codefirstcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261206091356_x.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Migrations\\20261206091356_x.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Migrations\\20261206091356_x.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Migrations\\20261206091356_x.cs",
+              "RelativeToolTip": "Codefirst\\Migrations\\20261206091356_x.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:13:56.438Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Codefirst\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:09:07.617Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Codefirst\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:08:42.686Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\appsettings.json",
+              "RelativeDocumentMoniker": "Codefirst\\appsettings.json",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\appsettings.json",
+              "RelativeToolTip": "Codefirst\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-06T09:07:04.621Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Program.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Program.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Program.cs",
+              "RelativeToolTip": "Codefirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:05:32.676Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\Employee.cs",
+              "RelativeToolTip": "Codefirst\\Models\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:01:50.842Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\Department.cs",
+              "RelativeToolTip": "Codefirst\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:02:51.357Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Codefirst\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Codefirst\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:15:16.76Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "Codefirst\\Views\\Employees\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "Codefirst\\Views\\Employees\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:23:23.683Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CodefirstContext.cs",
+              "DocumentMoniker": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\CodefirstContext.cs",
+              "RelativeDocumentMoniker": "Codefirst\\Models\\CodefirstContext.cs",
+              "ToolTip": "C:\\Users\\AC-User12\\source\\repos\\Codefirst\\Codefirst\\Models\\CodefirstContext.cs",
+              "RelativeToolTip": "Codefirst\\Models\\CodefirstContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:03:34.583Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
